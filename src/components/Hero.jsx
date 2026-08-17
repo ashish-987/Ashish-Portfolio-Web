@@ -1,7 +1,7 @@
 import { useRef, useEffect, useState } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
-import heroVideo from '../assets/hero video/ashish-hero.mp4';
+import heroVideo from '../assets/hero-video/ashish-hero.mp4';
 import { heroContent, socialLinks } from '../data/portfolioData';
 
 const Hero = () => {
